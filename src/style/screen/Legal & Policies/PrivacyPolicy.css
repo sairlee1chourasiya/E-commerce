@@ -1,0 +1,99 @@
+.row1 span{
+    color: black;
+}
+.row1 h5{
+    margin-left: 10px;
+    color: black;
+    font-weight: bolder;
+}
+
+.row1 p{
+    margin-top: 20px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.grievance {
+  width: 100%;
+  min-height: 100vh;
+  background: #f3f3f3;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+.grievance-card {
+  width: 100%;
+  max-width: 1300px;
+  background: #fff;
+  border: 1px solid #d8d8d8;
+  border-radius: 22px;
+  padding: 50px;
+}
+
+.grievance-card h1 {
+  font-size: 32px;
+  color: #111827;
+  margin-bottom: 35px;
+}
+
+.intro {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 40px;
+}
+
+.info p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #4b5563;
+  margin-bottom: 18px;
+}
+
+.info span {
+  font-weight: 400;
+  color: #111827;
+}
+
+.info a,
+.bottom-text a {
+  color: #ff4b4b;
+  text-decoration: none;
+}
+
+hr {
+  margin: 40px 0;
+  border: none;
+  border-top: 1px solid #dcdcdc;
+}
+
+.bottom-text p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+
+
+@media (max-width: 768px) {
+  .grievance-card {
+    padding: 30px 20px;
+  }
+
+  .grievance-card h1 {
+    font-size: 28px;
+  }
+
+  .intro,
+  .info p,
+  .bottom-text p {
+    font-size: 12px;
+  }
+}

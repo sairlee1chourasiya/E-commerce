@@ -1,0 +1,356 @@
+/* Pictures.css */
+/*
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#f5f5f5;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.picturess-container{
+
+  width:100%;
+
+  padding:40px 5%;
+
+  display:grid;
+
+  grid-template-columns:
+  1.2fr 1fr 1.2fr 1fr;
+
+  gap:28px;
+}
+
+
+
+.caard{
+
+  width:100%;
+
+  position:relative;
+
+  overflow:hidden;
+
+  border-radius:35px;
+
+  background:#ddd;
+}
+
+
+
+.caard img{
+
+  width:100%;
+
+  height:100%;
+
+  object-fit:cover;
+
+  display:block;
+
+  transition:0.5s;
+}
+
+.caard:hover img{
+
+  transform:scale(1.08);
+}
+
+
+
+.caard button{
+
+  position:absolute;
+
+  top:18px;
+  right:18px;
+
+  border:none;
+
+  background:white;
+
+  padding:14px 28px;
+
+  border-radius:40px;
+
+  font-size:13px;
+
+  font-weight:700;
+
+  letter-spacing:2px;
+
+  cursor:pointer;
+
+  z-index:10;
+}
+
+
+
+.caard-1{
+  height:460px;
+}
+
+.caard-2{
+  height:360px;
+}
+
+.caard-3{
+  height:460px;
+}
+
+.caard-4{
+  height:360px;
+}
+
+.caard-5{
+  margin-top:20px;
+  height:360px;
+}
+
+.caard-6{
+  margin-top:-90px;
+  height:460px;
+}
+
+.caard-7{
+  margin-top:20px;
+  height:360px;
+}
+
+.caard-8{
+  margin-top:-90px;
+  height:460px;
+}
+
+/* RESPONSIVE */
+
+/* Pictures.css 
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background: #f3f3f3;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.picturess-container{
+  width: 100%;
+  padding: 40px 5%;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 250px;
+  gap: 25px;
+}
+
+
+
+.card{
+  position: relative;
+  overflow: hidden;
+  border-radius: 35px;
+  display: block;
+  text-decoration: none;
+  background: #ddd;
+  transition: 0.4s;
+}
+
+.card:hover{
+  transform: scale(1.02);
+}
+
+.card img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.card button{
+  position: absolute;
+  top: 18px;
+  right: 18px;
+
+  border: none;
+  outline: none;
+
+  padding: 14px 28px;
+
+  border-radius: 40px;
+
+  background: white;
+  color: #111;
+
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+
+  cursor: pointer;
+}
+
+
+
+.card-1{
+  grid-row: span 2;
+}
+
+.card-2{
+  grid-row: span 1;
+}
+
+.card-3{
+  grid-row: span 2;
+}
+
+.card-4{
+  grid-row: span 1;
+}
+
+.card-5{
+  grid-row: span 1;
+}
+
+.card-6{
+  grid-row: span 2;
+}
+
+.card-7{
+  grid-row: span 1;
+}
+
+.card-8{
+  grid-row: span 2;
+}
+
+
+
+@media(max-width: 992px){
+
+  .picturess-container{
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media(max-width: 600px){
+
+  .picturess-container{
+    grid-template-columns: 1fr;
+  }
+
+}*/
+
+
+
+
+
+.picturess-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: 260px 260px 220px;
+  gap: 28px;
+  padding: 90px;
+  background-color: white;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+
+.picturess-container .card {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  display: block;
+  text-decoration: none;
+  background: #ccc;
+  width: 100%;
+  height: 100%;
+}
+
+.picturess-container .card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  display: block;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+}
+
+.picturess-container .card:hover img {
+  transform: scale(1.05);
+  opacity: 0.88;
+}
+
+
+.picturess-container .card button {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: rgba(255, 255, 255, 0.93);
+  color: #111111;
+  border: none;
+  border-radius: 50px;
+  padding: 6px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  cursor: default;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+
+
+.card-1 { grid-column: 1; grid-row: 1 / 3; }
+.card-7 { grid-column: 1; grid-row: 3; }
+
+
+.card-2 { grid-column: 2; grid-row: 1; }
+.card-5 { grid-column: 2; grid-row: 2 / 4; }
+
+.card-3 { grid-column: 3; grid-row: 1 / 3; }
+.card-8 { grid-column: 3; grid-row: 3; }
+
+
+.card-4 { grid-column: 4; grid-row: 1; }
+.card-6 { grid-column: 4; grid-row: 2 / 4; }
+
+
+@media (max-width: 1024px) {
+  .picturess-container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 240px 240px 240px 200px 200px 200px;
+  }
+  .card-1 { grid-column: 1; grid-row: 1 / 3; }
+  .card-2 { grid-column: 2; grid-row: 1; }
+  .card-3 { grid-column: 1; grid-row: 3 / 5; }
+  .card-4 { grid-column: 2; grid-row: 2; }
+  .card-5 { grid-column: 2; grid-row: 3 / 5; }
+  .card-6 { grid-column: 1; grid-row: 5; }
+  .card-7 { grid-column: 2; grid-row: 5; }
+  .card-8 { grid-column: 1; grid-row: 6; }
+}
+
+@media (max-width: 600px) {
+  .picturess-container {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+  .card-1, .card-2, .card-3, .card-4,
+  .card-5, .card-6, .card-7, .card-8 {
+    grid-column: 1 ;
+    grid-row: auto ;
+    min-height: 200px;
+  }
+}

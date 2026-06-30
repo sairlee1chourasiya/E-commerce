@@ -1,0 +1,553 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+
+.about-page {
+  width: 100%;
+  background: #f3f3f3;
+  font-family: Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+
+
+
+.breadcrumb {
+  width: 100%;
+
+  padding: 18px 7%;
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  font-size: 14px;
+
+  border-bottom: 1px solid #e5e5e5;
+
+  background: white;
+}
+
+.breadcrumb-home {
+  color: #666;
+  cursor: pointer;
+}
+
+.breadcrumb-active {
+  color: #e8352a;
+  font-weight: 700;
+}
+
+.breadcrumb-sep {
+  color: #999;
+}
+
+
+
+.hero-section {
+  width: 100%;
+  max-width: 1300px;
+
+  margin: auto;
+
+  padding: 80px 7%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 50px;
+}
+
+
+.hero-text {
+  width: 50%;
+
+  opacity: 0;
+  transform: translateY(40px);
+
+  transition: 0.8s;
+}
+
+.hero-text.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.hero-label {
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  color: #e8352a;
+
+  margin-bottom: 15px;
+}
+
+.hero-title {
+  font-size: 70px;
+  font-weight: 900;
+
+  line-height: 1.05;
+
+  color: #111;
+
+  margin-bottom: 25px;
+}
+
+.hero-desc {
+  font-size: 17px;
+  line-height: 1.8;
+
+  color: #555;
+
+  margin-bottom: 35px;
+
+  max-width: 520px;
+}
+
+
+
+.hero-btn {
+  padding: 18px 34px;
+
+  border: none;
+
+  background: #e8352a;
+  color: white;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+  margin-bottom: 40px;
+}
+
+.hero-btn:hover {
+  background: #c62820;
+}
+
+
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat-value {
+  font-size: 30px;
+  font-weight: 900;
+
+  color: #e8352a;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #666;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+}
+
+
+
+.hero-images {
+  width: 50%;
+  height: 500px;
+
+  position: relative;
+
+  opacity: 0;
+  transform: translateY(40px);
+
+  transition: 1s;
+}
+
+.hero-images.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+.hero-img-back {
+  width: 72%;
+  height: 72%;
+
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  border-radius: 18px;
+  overflow: hidden;
+
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+
+
+.hero-img-front {
+  width: 65%;
+  height: 68%;
+
+  position: absolute;
+  left: 0;
+  bottom: 0;
+
+  border-radius: 18px;
+  overflow: hidden;
+
+  border: 5px solid white;
+
+  box-shadow: 0 15px 45px rgba(0,0,0,0.18);
+}
+
+
+
+.hero-img-back img,
+.hero-img-front img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+
+
+.iqt-section {
+  width: 100%;
+
+  background: white;
+
+  padding: 90px 7%;
+}
+
+.iqt-inner {
+  width: 100%;
+  max-width: 1300px;
+
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 60px;
+}
+
+
+
+.iqt-img-wrapper {
+  width: 50%;
+  position: relative;
+}
+
+.iqt-img-frame {
+  width: 100%;
+
+  border-radius: 22px;
+  overflow: hidden;
+
+  box-shadow: 0 12px 40px rgba(0,0,0,0.12);
+}
+
+.iqt-img-frame img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  display: block;
+}
+
+
+
+.iqt-accent-box {
+  width: 110px;
+  height: 110px;
+
+  border: 4px solid #e8352a;
+
+  border-radius: 14px;
+
+  position: absolute;
+  left: -20px;
+  bottom: -20px;
+}
+
+
+
+.iqt-text {
+  width: 50%;
+}
+
+.iqt-heading {
+  font-size: 45px;
+  font-weight: 900;
+
+  color: #111;
+
+  line-height: 1.2;
+
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: #e8352a;
+}
+
+.iqt-divider {
+  width: 55px;
+  height: 4px;
+
+  background: #e8352a;
+
+  border-radius: 10px;
+
+  margin-bottom: 30px;
+}
+
+.iqt-para {
+  font-size: 16px;
+  line-height: 1.9;
+
+  color: #555;
+
+  margin-bottom: 24px;
+}
+
+
+.team-section {
+  width: 100%;
+
+  padding: 90px 7%;
+
+  background: #f3f3f3;
+}
+
+
+
+.team-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.team-label {
+  font-size: 13px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+
+  color: #e8352a;
+
+  margin-bottom: 12px;
+}
+
+.team-title {
+  font-size: 46px;
+  font-weight: 900;
+
+  color: #111;
+
+  margin-bottom: 18px;
+}
+
+.team-subtitle {
+  max-width: 700px;
+
+  margin: auto;
+
+  font-size: 16px;
+  line-height: 1.8;
+
+  color: #666;
+}
+
+
+
+.team-grid {
+  width: 100%;
+  max-width: 1200px;
+
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 30px;
+}
+
+
+
+.team-card {
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 35px 25px;
+
+  text-align: center;
+
+  box-shadow: 0 5px 25px rgba(0,0,0,0.07);
+
+  transition: 0.3s;
+}
+
+.team-card:hover {
+  transform: translateY(-8px);
+}
+
+
+
+.team-avatar {
+  width: 95px;
+  height: 95px;
+
+  border-radius: 50%;
+  overflow: hidden;
+
+  margin: auto auto 18px;
+
+  border: 3px solid #e8352a;
+}
+
+.team-avatar img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+
+
+.team-name {
+  font-size: 20px;
+  font-weight: 800;
+
+  color: #111;
+
+  margin-bottom: 8px;
+}
+
+.team-role {
+  font-size: 12px;
+  font-weight: 700;
+
+  color: #e8352a;
+
+  letter-spacing: 1px;
+
+  margin-bottom: 15px;
+
+  text-transform: uppercase;
+}
+
+.team-bio {
+  font-size: 15px;
+  line-height: 1.7;
+
+  color: #666;
+}
+
+
+
+@media (max-width: 992px) {
+
+  .hero-section,
+  .iqt-inner {
+    flex-direction: column;
+  }
+
+  .hero-text,
+  .hero-images,
+  .iqt-img-wrapper,
+  .iqt-text {
+    width: 100%;
+  }
+
+  .hero-title {
+    font-size: 52px;
+  }
+
+  .hero-images {
+    height: 400px;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .hero-section,
+  .iqt-section,
+  .team-section {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .hero-title {
+    font-size: 42px;
+  }
+
+  .iqt-heading {
+    font-size: 34px;
+  }
+
+  .team-title {
+    font-size: 34px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  .hero-title {
+    font-size: 34px;
+  }
+
+  .hero-desc,
+  .iqt-para,
+  .team-subtitle,
+  .team-bio {
+    font-size: 14px;
+  }
+
+  .hero-btn {
+    width: 100%;
+  }
+
+  .hero-images {
+    height: 300px;
+  }
+
+  .team-card {
+    padding: 28px 20px;
+  }
+}

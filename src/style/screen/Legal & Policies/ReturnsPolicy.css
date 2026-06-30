@@ -1,0 +1,365 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.full-page{
+    width: 100%;
+}
+.upper-part{
+    display: flex;
+    width: 100%;
+    height: 100px;
+    background-color: #f5f5f5;
+    gap: 10px;
+    margin-top: 90px;
+    
+}
+.upper-part :first-child{
+margin-left: 40px;
+  margin-top: 30px;
+    color: rgb(39, 35, 35);
+}
+.upper-part :nth-child(2){
+    color: rgb(156, 156, 156);
+    margin-top: 30px;
+  
+}
+
+.upper-part :nth-child(3){
+    color: red;
+    margin-top: 30px;
+   
+}
+.return-page{
+    width: 100%;
+}
+
+.heeading{
+    font-size: 28px;
+    text-align: center;
+    margin-top: 40px;
+}
+.hori-line{
+    width: 120px;
+    height: 4px;
+    background-color: red;
+    border-radius: 10px;
+   margin-left: 650px;
+   margin-top: 20px;
+   
+
+
+}
+.lower-heeading{
+    font-size: 16px;
+    font-weight:bold ;
+    color: rgb(85, 83, 83);
+    text-align: center;
+    margin-top: 25px;
+}
+
+.first-box span {
+    color: red;
+    display: flex;
+
+}
+.first-box {
+    border: solid 1px gray;
+    background-color: #f5f5f5;
+    width:70%;
+    height: 270px;
+    border-radius: 10px;
+   margin-left: 200px;
+   margin-top: 50px;
+    
+   
+
+}
+
+.toppart h2 {
+ margin-top: 15px;
+    margin-left: 10px;
+;}
+
+
+.toppart span {
+margin-bottom: -5px;
+    margin-left: 10px;
+margin-top: 20px;}
+
+
+
+.toppart{
+    display: flex;
+}
+.sscndpart{
+    display: flex;
+    margin-bottom: 20px;
+
+}
+.sscndpart h2{
+    margin-top: -5px;
+    margin-left: 10px;
+}
+.sscndpart span{
+color: red;
+
+
+}
+.scndpart{
+    margin-top: 40px;
+    margin-left: 210px;
+}
+.scndpart p {
+
+    margin-bottom: 40px;
+    font-size: large;
+    line-height: 30px;
+}
+.scndpart ul{
+
+    font-size: large;
+}
+
+
+.scndpart li{
+   line-height: 35px;
+}
+.innerbox{
+    display: flex;
+    gap: 20px;
+}
+
+.catogerypart{
+      margin-left: 190px;
+          margin-top: 40px;
+          font-size: large;
+          
+
+}
+.catogerypart h2{
+    margin-bottom: 20px}
+
+.catogerypart button{
+
+    background-color: rgb(192, 243, 192);
+    color: green;
+    margin-top: 20px;
+   font-weight: bold;
+    margin-left: 360px;
+    border-radius: 10px;
+    width: 25%;
+    height: 30px;
+
+    }
+
+
+
+.leftdiv{
+    border: solid 1px gray;
+    border-radius: 10px;
+    width: 40%;
+    height: 330px;
+    font-size: 16px;
+    margin-top: 20px;
+  margin-bottom: 60px;
+
+    }
+.leftdiv h4{
+margin-top: -20px;
+margin-bottom: 10px;
+  margin-left: 20px;
+}  
+.leftdiv p{
+    margin-left: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: gray;
+}  
+.leftdiv ul{
+
+  margin-left: 20px;
+    line-height: 30px;
+    font-size: 14px;
+    color: gray;
+
+}
+.box{
+     border: solid 1px gray;
+     width: 95%;
+      height: 90px;
+      border-radius: 10px;
+      margin-top: 10px;
+      background-color: #f5f5f5;
+      font-size: 14px;
+      line-height: 20px;
+      
+}
+.box p{
+    margin-top: 10px;
+}
+
+
+.leftdiv .blue{
+   background-color: rgb(117, 117, 189);
+   color: rgb(27, 27, 161);
+   
+}
+.centerdiv{
+    border: 1px solid gray;
+    width: 81%;
+    border-radius: 10px;
+}
+.centerdiv h2{
+margin-top: 20px;
+margin-left: 30px;
+font-size: 18px;
+}
+
+.centerdiv p{
+margin-top: 20px;
+margin-left: 30px;
+font-size: 18px;
+margin-bottom: 20px;
+font-weight: 700;
+color: gray;
+}
+
+.centerdiv ul{
+  margin-left: 20px;
+    line-height: 30px;
+    font-size: 14px;
+    color: gray;}
+
+
+
+    .box1{
+
+        border: solid 1px gray;
+     width: 95%;
+      height: 75px;
+      border-radius: 10px;
+      
+    
+      font-size: 14px;
+      line-height: 20px;
+       background-color: rgb(225, 146, 146);
+
+    }
+
+    
+    .box1 p{
+        margin-top: 20px;
+        font-size: 14px;
+      line-height: 20px;
+      color: rgb(114, 20, 20);
+     
+
+
+    }
+    .ldiv{
+        border: solid 1px gray;
+        width: 39%;
+      
+      border-radius: 10px;
+      margin-top: 10px;
+    
+      font-size: 14px;
+      line-height: 20px;
+     background-color: #f5f5f5;
+
+    }
+    .lldiv{
+        display: flex;
+        gap: 30px;
+        margin-top: 20px;
+    }
+      .ldiv h4{
+        margin-left: 20px}
+
+     .ldiv ul{
+        margin-left: 20px;
+         font-size: 14px;
+      line-height: 20px;
+      color: gray
+    
+    
+    
+    }
+
+
+    .ldiv .only{
+   background-color: rgb(221, 88, 88);
+   color: rgb(131, 21, 21);
+margin-left: 350px;
+border: 1px solid rgb(221, 88, 88);
+  
+   cursor: pointer;
+}
+
+.nondiv{
+
+    border: 1px solid gray;
+    width: 70%;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-left: 180px;
+     background-color: rgb(236, 163, 163);
+
+}
+
+.nondiv h2{
+
+    margin-top: 30px;
+    margin-left: 40px;
+    color: red;
+}
+
+.nondiv p{
+     margin-top: 30px;
+      color: rgb(131, 21, 21);
+    margin-left: 30px;}
+
+    .nondiv ul{
+            color: rgb(131, 21, 21);
+             margin-top: 20px;
+    margin-left: 40px;
+    line-height: 20px;
+
+     
+
+
+    }
+    .nondiv h6{
+        font-size: 14px;
+
+        margin-top: 20px;
+        margin-left: -20px;
+
+
+
+    }
+    .lastdiv h3{
+        margin-left: 230px;
+        margin-top: 50px;
+        font-size: 22px;
+    }
+
+
+     .lastdiv p{
+        margin-left: 200px;
+        margin-top: 40px;
+        line-height: 20px;
+        margin-bottom: 50px;
+    }
+    .lastdiv svg{
+        color: red;
+        margin-left: -40px;
+    }
+
+
+    
+
+
+

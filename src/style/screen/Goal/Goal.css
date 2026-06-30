@@ -1,0 +1,187 @@
+.mv-page {
+  font-family: "Arial", sans-serif;
+  min-height: 100vh;
+}
+ 
+
+.mv-dark-section {
+  position: relative;
+  background: #1e1e24;
+  padding: 72px 48px;
+  overflow: hidden;
+}
+ 
+.mv-watermark {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(80px, 14vw, 160px);
+  font-weight: 900;
+  color: rgba(255, 255, 255, 0.04);
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  pointer-events: none;
+  user-select: none;
+  font-family: "Arial Black", sans-serif;
+}
+ 
+
+.mv-cards-row {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+ 
+
+.mv-card {
+  flex: 1 1 340px;
+  background: #2a2a32;
+  border-radius: 16px;
+  padding: 36px 32px 40px;
+  border-top: 3px solid #e8352a;
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.25s ease;
+}
+.mv-card--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.mv-card:hover {
+  box-shadow: 0 12px 40px rgba(232, 53, 42, 0.15);
+  transform: translateY(-4px);
+}
+ 
+.mv-card-icon {
+  margin-bottom: 24px;
+}
+ 
+.mv-card-title {
+  font-size: 16px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+  font-family: "Arial Black", "Arial", sans-serif;
+}
+ 
+.mv-card-text {
+  font-size: 14.5px;
+  color: #aaaaaa;
+  line-height: 1.75;
+  font-family: "Georgia", serif;
+}
+ 
+
+.wcu-section {
+  background: #ffffff;
+  padding: 80px 48px 96px;
+}
+ 
+/* Header */
+.wcu-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 64px;
+}
+ 
+.wcu-title {
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 900;
+  color: #1a1a1a;
+  margin-bottom: 16px;
+  font-family: "Arial Black", "Arial", sans-serif;
+  letter-spacing: -0.01em;
+}
+ 
+.wcu-divider {
+  width: 56px;
+  height: 3px;
+  background: #e8352a;
+  border-radius: 2px;
+  margin: 0 auto 24px;
+}
+ 
+.wcu-subtitle {
+  font-size: 15.5px;
+  color: #666;
+  line-height: 1.7;
+  font-family: "Georgia", serif;
+}
+ 
+.wcu-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+  justify-content: center;
+}
+ 
+.wcu-card {
+  flex: 0 1 320px;
+  background: #f7f7f9;
+  border-radius: 20px;
+  padding: 40px 28px 36px;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s ease, transform 0.55s ease, box-shadow 0.25s ease;
+}
+.wcu-card--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.wcu-card:hover {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.09);
+  transform: translateY(-5px);
+}
+ 
+.wcu-icon-circle {
+  width: 72px;
+  height: 72px;
+  background: #ebebed;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 28px;
+  transition: background 0.2s ease;
+}
+.wcu-card:hover .wcu-icon-circle {
+  background: #fde8e7;
+}
+.wcu-card:hover .wcu-icon-circle svg {
+  stroke: #e8352a;
+}
+ 
+.wcu-card-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: #1a1a1a;
+  letter-spacing: 0.1em;
+  margin-bottom: 14px;
+  font-family: "Arial Black", "Arial", sans-serif;
+}
+ 
+.wcu-card-text {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.7;
+  font-family: "Georgia", serif;
+}
+ 
+
+@media (max-width: 768px) {
+  .mv-dark-section { padding: 48px 20px; }
+  .mv-cards-row     { gap: 20px; }
+  .wcu-section      { padding: 56px 20px 72px; }
+  .wcu-grid         { gap: 16px; }
+  .wcu-card         { flex: 0 1 100%; }
+}
+ 

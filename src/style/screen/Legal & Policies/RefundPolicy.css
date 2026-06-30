@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.refund {
+  width: 100%;
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.refund-container {
+  max-width: 900px;
+  margin: auto;
+}
+
+
+
+.refund-top {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.refund-top h1 {
+  font-size: 42px;
+  color: #111827;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.line {
+  width: 70px;
+  height: 3px;
+  background: #ff4d4d;
+  margin: auto;
+  border-radius: 20px;
+  margin-bottom: 25px;
+}
+
+.refund-top h3 {
+  font-size: 18px;
+  color: #4b5563;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.refund-top p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4b5563;
+}
+
+
+.refund-box {
+  margin-bottom: 45px;
+}
+
+.refund-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.icon {
+  font-size: 24px;
+  color: #ff4d4d;
+  display: flex;
+}
+
+.refund-heading h2 {
+  font-size: 28px;
+  color: #111827;
+  font-weight: 700;
+}
+
+.refund-box ul {
+  padding-left: 40px;
+}
+
+.refund-box li {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 14px;
+}
+
+
+.support-card {
+  background: #fff;
+  border: 1px solid #d9d9d9;
+  border-radius: 16px;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+.support-card h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.support-card p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #4b5563;
+  margin-bottom: 20px;
+}
+
+.support-card h4 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: #111827;
+}
+
+.support-card a {
+  color: #ff4d4d;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+
+@media (max-width: 768px) {
+  .refund {
+    padding: 40px 15px;
+  }
+
+  .refund-top h1 {
+    font-size: 32px;
+  }
+
+  .refund-top h3 {
+    font-size: 16px;
+  }
+
+  .refund-top p {
+    font-size: 16px;
+  }
+
+  .refund-heading {
+    gap: 10px;
+  }
+
+  .icon {
+    font-size: 20px;
+  }
+
+  .refund-heading h2 {
+    font-size: 22px;
+  }
+
+  .refund-box ul {
+    padding-left: 25px;
+  }
+
+  .refund-box li {
+    font-size: 16px;
+  }
+
+  .support-card {
+    padding: 22px;
+  }
+
+  .support-card h2 {
+    font-size: 24px;
+  }
+
+  .support-card p,
+  .support-card h4 {
+    font-size: 16px;
+  }
+}
