@@ -21,6 +21,8 @@ import Gallery from './Components/Legal & Policies/Gallery';
 
 import ProductDetails from './Components/Home/ProductDetails';
 import GallearyDetails from './Components/Shop/Gallarydetails';
+import ShopCard from './Components/Home/ShopCard';
+
 
 
 
@@ -44,6 +46,7 @@ function App() {
         <Route path="/refundpolicy" element={<RefundPolicy/>}/>
         <Route path="/cancellationpolicy" element={<CancellationPolicy/>}/>
         <Route path="/shipping-policy" element={<ShippingPolicy/>}/>
+        <Route path="/shop-card" element={<NavbarLayout screen={<ShopCard/>} />} />
         
          <Route path="/foundation" element={<NavbarLayout screen={<Foundation />} />} />
         <Route path="/photos" element={<NavbarLayout screen={<Photos />} />} />
@@ -113,6 +116,7 @@ function App() {
 
    
     </>
+    
   )
 }
 

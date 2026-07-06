@@ -1,3 +1,7 @@
+
+/*
+
+
 * {
   margin: 0;
   padding: 0;
@@ -294,6 +298,335 @@
 
   .best-container {
     grid-template-columns: 1fr;
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+
+  .arrow {
+    display: none;
+  }
+
+  .best-title h1 {
+    font-size: 38px;
+  }
+}
+
+*/
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.best {
+  width: 100%;
+  background: #fff;
+  padding: 80px 6%;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.best-title {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.best-title h1 {
+  font-size: 32px;
+  color: #222;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.line {
+  width: 90px;
+  height: 4px;
+  background: #ff4d4d;
+  margin: auto;
+  border-radius: 10px;
+}
+
+/* OUTER WRAPPER: arrows + viewport */
+.best-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  margin-bottom: 80px;
+}
+
+/* VIEWPORT: sirf 5 cards jitna area dikhega, baaki hidden */
+.best-viewport {
+  flex: 1;
+  overflow: hidden;
+}
+
+/* TRACK: saare cards ek row me, isi ko slide karte hain */
+.best-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+/* HAR SLIDE: exactly 1/5th width, isliye 1 step = 1 card move */
+.cardd-slide {
+  flex: 0 0 20%;
+  max-width: 20%;
+
+  border-right: 1px solid #eee;
+}
+
+.cardd-slide:last-child {
+  border-right: none;
+}
+
+.cardd {
+  background: #fff;
+  overflow: hidden;
+  position: relative;
+
+  height: 100%;
+  padding: 20px;
+  text-align: center;
+
+  transition: 0.3s;
+}
+
+.cardd:hover {
+  transform: translateY(-8px);
+}
+
+.badges {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 20px;
+}
+
+.discount {
+  background: #ff4d4d;
+  color: white;
+
+  padding: 6px 12px;
+
+  border-radius: 5px;
+
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.discount.new-tag {
+  background: #00c853;
+}
+
+.spv {
+  background: #e8f5e9;
+  color: #00c853;
+
+  padding: 6px 12px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: bold;
+
+  white-space: nowrap;
+}
+
+.image-boox {
+  width: 100%;
+  height: 220px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 10px;
+}
+
+.image-boox img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+}
+
+.content {
+  padding: 15px 0;
+  text-align: center;
+}
+
+.content h3 {
+  font-size: 18px;
+  color: #222;
+
+  margin-bottom: 15px;
+
+  min-height: 46px;
+}
+
+.brand {
+  border: 1px solid #ddd;
+  background: transparent;
+
+  padding: 8px 18px;
+
+  border-radius: 20px;
+
+  font-size: 12px;
+  font-weight: bold;
+
+  color: #666;
+
+  margin-bottom: 18px;
+
+  cursor: default;
+}
+
+.price-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 10px;
+}
+
+.new-price {
+  color: #ff4d4d;
+
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.old-price {
+  color: #999;
+
+  text-decoration: line-through;
+
+  font-size: 16px;
+}
+
+.buyy-btn {
+  position: absolute;
+
+  left: 50%;
+  bottom: -70px;
+
+  transform: translateX(-50%);
+
+  width: 80%;
+  height: 48px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: #ff4d4d;
+  color: white;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition: 0.4s ease;
+}
+.cardd:hover .buyy-btn {
+  bottom: 15px;
+}
+
+.arrow {
+  width: 55px;
+  height: 55px;
+  flex-shrink: 0;
+
+  border: 1px solid #eee;
+  border-radius: 50%;
+
+  background: white;
+  color: #333;
+
+  font-size: 22px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+
+  z-index: 10;
+
+  transition: 0.3s;
+}
+
+.arrow:hover {
+  background: #ff4d4d;
+  border-color: #ff4d4d;
+  color: white;
+}
+
+.arrow:disabled {
+  cursor: not-allowed;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 20px;
+}
+
+.feature {
+  background: #f5f5f5;
+
+  padding: 15px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 20px;
+
+  border-radius: 2px;
+}
+
+.feature span {
+  font-size: 42px;
+}
+
+.feature h4 {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #222;
+  font-weight: 800;
+}
+
+.feature p {
+  font-size: 14px;
+  color: #666;
+  font-weight: 530;
+}
+
+@media (max-width: 1200px) {
+  .cardd-slide {
+    flex: 0 0 33.333%;
+    max-width: 33.333%;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .cardd-slide {
+    flex: 0 0 100%;
+    max-width: 100%;
+    border-right: none;
   }
 
   .features {

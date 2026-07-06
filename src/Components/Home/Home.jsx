@@ -1,3 +1,6 @@
+
+
+
 import React, { useEffect, useState } from "react";
 import "../../style/screen/Home/Home.css";
 
@@ -6,43 +9,44 @@ import DealOfWeek from "./DealOfWeek";
 import BestSellers from "./BestSellers";
 import Footer from "../Footer/Footer";
 
-
 const Home = () => {
 
-
+  // API empty rakhi hai
   const [slides, setSlides] = useState([]);
-
 
   const [current, setCurrent] = useState(0);
 
+  // LOCAL SLIDES
+  useEffect(() => {
 
+    const localSlides = [
+      {
+        image:
+          "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f",
+        title: "Exclusive Bramds New Collection",
+        
+      },
 
+      {
+        image:
+          "https://images.unsplash.com/photo-1469334031218-e382a71b716b",
+        title: "Discover The New Season",
+      
+      },
 
+      {
+        image:
+          "https://images.unsplash.com/photo-1445205170230-053b83016050",
+        title: "Get up to 30% Off New Arrivals",
+        
+      }
+    ];
 
+    setSlides(localSlides);
 
-useEffect(() => {
+  }, []);
 
-  fetch("https://ssi.apis.netroot.in/api/upload-images/type/homepage")
-
-    .then((res) => res.json())
-
-    .then((data) => {
-
-      console.log(data.data);
-
-      setSlides(data.data);
-
-    })
-
-    .catch((err) => {
-
-      console.log(err);
-
-    });
-
-}, []);
-
-
+  // AUTO SLIDE
   useEffect(() => {
 
     if (slides.length === 0) return;
@@ -59,7 +63,6 @@ useEffect(() => {
 
   }, [slides]);
 
-
   const nextSlide = () => {
 
     setCurrent(
@@ -67,7 +70,6 @@ useEffect(() => {
     );
 
   };
-
 
   const prevSlide = () => {
 
@@ -77,82 +79,83 @@ useEffect(() => {
 
   };
 
-  
   if (slides.length === 0) {
     return <h1>Loading...</h1>;
   }
 
   return (
-     <div className="one">
-    <section
-      className="slider"
-      style={{
-        backgroundImage: `url(${slides[current].image})`,
-      }}
-    >
-      
+    <div className="one">
 
-   
-      <div className="overlay"></div>
+      <section
+        className="slider"
+        style={{
+          backgroundImage: `url(${slides[current].image})`,
+        }}
+      >
 
-    
-      <div className="slider-content">
+        <div className="overlay"></div>
 
-        <p className="tag">
-          SPRING / SUMMER COLLECTION
-        </p>
+        <div className="slider-content">
 
-       
-        <h1>
+          <p className="tag">
+            AUTUMN / WINTER 2018
+          </p>
 
-          {slides[current].title.substring(0, 20)}
+          <h1>
+            {slides[current].title}
+          </h1>
 
-          <br />
-
-          <span>
-            New Collection
-          </span>
-
-        </h1>
-
-       
-        <p className="desc">
           
 
-        {slides[current]?.description?.substring(0, 100) || "No Description"}
+          <button>
+            DISCOVER
+          </button>
 
-        </p>
+        </div>
 
-        <button>
-          SHOP NOW
+        {/* PREV */}
+        <button
+          className="prev"
+          onClick={prevSlide}
+        >
+          ❮
         </button>
 
-      </div>
+        {/* NEXT */}
+        <button
+          className="next"
+          onClick={nextSlide}
+        >
+          ❯
+        </button>
 
-   
-      <button
-        className="prev"
-        onClick={prevSlide}
-      >
-        ❮
-      </button>
+        {/* DOTS */}
+        <div className="dots">
 
-   
-      <button
-        className="next"
-        onClick={nextSlide}
-      >
-        ❯
-      </button>
+          {slides.map((_, index) => (
+            <span
+              key={index}
+              className={
+                current === index
+                  ? "dot active-dot"
+                  : "dot"
+              }
+              onClick={() => setCurrent(index)}
+            ></span>
+          ))}
 
-    </section>  
-    <NewArrivals/>
-    
-    <DealOfWeek/>
-    <BestSellers/>
-    <Footer/>
+        </div>
 
-    
+      </section>
+
+      <NewArrivals />
+
+      <DealOfWeek />
+
+      <BestSellers />
+
+      <Footer />
+
     </div>
   );
 };

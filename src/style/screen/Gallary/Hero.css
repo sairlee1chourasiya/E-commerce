@@ -82,7 +82,25 @@
 .hero-title span {
   color: #ff5c8a;
 }
+.big-head h2{
 
+  font-size: 60px;
+  font-weight: 800;
+  color: white;
+
+}
+
+.big-head span{
+
+  font-size: 60px;
+  font-weight: 800;
+  color: rgb(221, 85, 108);
+
+}
+.big-head h1{
+  font-size: 16px;
+  font-weight: 400;
+}
 
 
 .hero-desc {

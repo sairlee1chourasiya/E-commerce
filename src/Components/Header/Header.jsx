@@ -8,6 +8,7 @@ import { FiSearch } from "react-icons/fi";
 import { FaRegUser } from "react-icons/fa";
 import { HiOutlineShoppingCart } from "react-icons/hi";
 import { NavLink, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 
 const Header = () => {
@@ -37,7 +38,9 @@ const Header = () => {
         <NavLink to="/login"> <FaRegUser className="icun" /></NavLink>
 
         <div className="cart">
-          <HiOutlineShoppingCart className="icun" />
+         <Link to="/shop-card">
+  <HiOutlineShoppingCart className="icun" />
+</Link>
           <span>0</span>
         </div>
 

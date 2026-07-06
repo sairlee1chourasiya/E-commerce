@@ -55,6 +55,14 @@ const Hero = () => {
 
           </div>
 
+          <div className="big-head"><h2>Celebrating Success,<br />
+            <span>Creating Memories.</span>
+
+</h2>
+<p  style={{ color: "white", fontSize: "16px",  marginTop: "20px"}}>Relive the greatest moments of the SSI Success community. From massive product launches and international trips to prestigious rank award ceremonies.</p>
+
+</div>
+
          
           {
             safeData.map((item, index) => (

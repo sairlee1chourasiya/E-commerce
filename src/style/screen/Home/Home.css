@@ -1,11 +1,17 @@
-* {
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+.one{
+  width: 100%;
+  overflow-x: hidden;
+}
 
-.slider {
+/* ================= SLIDER ================= */
+
+.slider{
   width: 100%;
   height: 100vh;
 
@@ -18,154 +24,246 @@
   display: flex;
   align-items: center;
 
-  transition: 0.5s ease;
+  transition: 0.5s ease-in-out;
 }
 
+/* OVERLAY */
 
-.overlay {
+.overlay{
   position: absolute;
   inset: 0;
 
-  background: rgba(0, 0, 0, 0.5);
+  background: rgba(0,0,0,0.35);
 }
 
+/* CONTENT */
 
-
-.slider-content {
+.slider-content{
   position: relative;
-  z-index: 10;
+  z-index: 2;
 
   color: white;
 
-  padding-left: 90px;
+  margin-left: 90px;
 
-  max-width: 700px;
+  max-width: 650px;
 }
 
-
-
-.tag {
+.tag{
   font-size: 14px;
   letter-spacing: 4px;
+  font-weight: 700;
 
   margin-bottom: 20px;
 
   color: rgba(255,255,255,0.8);
 }
 
-
-
-.slider-content h1 {
-  font-size: 55px;
-  line-height: 1.1;
+.slider-content h1{
+  font-size: 60px;
+  font-weight: 800;
+  line-height: 95px;
 
   margin-bottom: 25px;
-
-  font-weight: 600;
 }
 
-.slider-content h1 span {
-  color: #ff5a5f;
-}
-
-
-
-.desc {
+.desc{
   font-size: 18px;
-  line-height: 1.7;
+  line-height: 30px;
 
-  color: rgba(255,255,255,0.8);
+  color: #ececec;
 
   margin-bottom: 35px;
 }
 
-
-
-.slider-content button {
-  padding: 15px 38px;
+.slider-content button{
+  width: 220px;
+  height: 65px;
 
   border: none;
-  outline: none;
 
-  background: #ff5a5f;
+  background: #ff4d5a;
+
   color: white;
 
-  font-size: 15px;
+  font-size: 18px;
   font-weight: 700;
+  letter-spacing: 2px;
 
   cursor: pointer;
 
-  transition: 0.3s ease;
+  transition: 0.3s;
 }
 
-.slider-content button:hover {
-  background: #ff3238;
+.slider-content button:hover{
+  background: #e63f4d;
 }
 
-
+/* ================= ARROWS ================= */
 
 .prev,
-.next {
+.next{
   position: absolute;
   top: 50%;
 
   transform: translateY(-50%);
 
-  width: 55px;
-  height: 55px;
-
-  border: none;
+  width: 70px;
+  height: 70px;
 
   border-radius: 50%;
+  border: none;
 
-  background: rgba(255,255,255,0.2);
+  background: rgba(0,0,0,0.25);
 
   color: white;
 
-  font-size: 28px;
+  font-size: 40px;
 
   cursor: pointer;
 
   z-index: 10;
 
-  transition: 0.3s ease;
+  transition: 0.3s;
 }
 
 .prev:hover,
-.next:hover {
-  background: rgba(255,255,255,0.4);
+.next:hover{
+  background: rgba(0,0,0,0.45);
 }
 
-.prev {
-  left: 20px;
+.prev{
+  left: 40px;
 }
 
-.next {
-  right: 20px;
+.next{
+  right: 40px;
 }
 
+/* ================= DOTS ================= */
 
-@media (max-width: 768px) {
+.dots{
+  position: absolute;
 
-  .slider-content {
-    padding-left: 30px;
-    padding-right: 30px;
+  bottom: 40px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  display: flex;
+  gap: 12px;
+
+  z-index: 10;
+}
+
+.dot{
+  width: 14px;
+  height: 14px;
+
+  border-radius: 50%;
+
+  background: rgba(255,255,255,0.5);
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.active-dot{
+  width: 40px;
+
+  border-radius: 20px;
+
+  background: #ff4d5a;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 992px){
+
+  .slider-content{
+    margin-left: 60px;
+    max-width: 500px;
   }
 
-  .slider-content h1 {
+  .slider-content h1{
+    font-size: 60px;
+    line-height: 70px;
+  }
+}
+
+@media (max-width: 768px){
+
+  .slider{
+    height: 90vh;
+  }
+
+  .slider-content{
+    margin-left: 30px;
+    margin-right: 30px;
+  }
+
+  .slider-content h1{
     font-size: 45px;
+    line-height: 55px;
   }
 
-  .desc {
+  .tag{
+    font-size: 14px;
+    letter-spacing: 2px;
+  }
+
+  .desc{
     font-size: 15px;
+    line-height: 25px;
+  }
+
+  .slider-content button{
+    width: 180px;
+    height: 55px;
+
+    font-size: 16px;
   }
 
   .prev,
-  .next {
-    width: 45px;
-    height: 45px;
+  .next{
+    width: 50px;
+    height: 50px;
 
-    font-size: 22px;
+    font-size: 28px;
   }
 
+  .prev{
+    left: 15px;
+  }
+
+  .next{
+    right: 15px;
+  }
+}
+
+@media (max-width: 480px){
+
+  .slider-content h1{
+    font-size: 36px;
+    line-height: 46px;
+  }
+
+  .desc{
+    font-size: 14px;
+  }
+
+  .slider-content button{
+    width: 160px;
+    height: 50px;
+  }
+
+  .dot{
+    width: 10px;
+    height: 10px;
+  }
+
+  .active-dot{
+    width: 28px;
+  }
 }
